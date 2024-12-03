@@ -121,17 +121,17 @@ go build
 ./delivery-fare-estimation <input_file.csv>
 ```
 
-The results will be saved in the 'output_dataset/' folder as:
+The results will be saved in the `output_dataset/` folder as:
 
-- 'filtered_data.csv'
-- fares.csv
+- `filtered_data.csv`
+- `fares.csv`
 
 ### Test Datasets
-- 'medium_data.csv' (50 deliveries)
-- 'large_data.csv' (200 deliveries)
-- 'huge_data.csv' (over 390,000 deliveries; file size: 1.19 GB)
+- `medium_data.csv` (50 deliveries)
+- `large_data.csv` (200 deliveries)
+- `huge_data.csv` (over 390,000 deliveries; file size: 1.19 GB)
 
-**Note:** To test with the large dataset ('huge_data.csv'), you will need to extract the 'huge_data.zip' file first, as the dataset is compressed.
+**Note:** To test with the large dataset (`huge_data.csv`), you will need to extract the `huge_data.zip` file first, as the dataset is compressed.
 
 ## Conclusion
 
